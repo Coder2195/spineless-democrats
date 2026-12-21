@@ -33,7 +33,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Disclaimer />
         </header>
         <main>{children}</main>
-        <footer></footer>
+        <footer>
+          <div className="restrict-width">
+            Made with spine by <a href="https://coder2195.dev">Amber</a> ❤️
+          </div>
+        </footer>
       </body>
     </html>
   );

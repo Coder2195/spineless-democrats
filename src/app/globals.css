@@ -35,13 +35,13 @@
   :root {
     --background: #fff;
     --foreground: #000;
-    @apply text-[12px] sm:text-[14px] md:text-[16px] lg:text-[18px] xl:text-[22px];
+    @apply text-[12px] sm:text-[13px] md:text-[15px] lg:text-[16px] xl:text-[18px] 2xl:text-[20px];
   }
 
   body {
     background: var(--background);
     color: var(--foreground);
-    @apply font-hex-franklin w-dvw h-dvw overflow-x-hidden;
+    @apply font-hex-franklin w-dvw h-dvw overflow-x-hidden pt-16;
   }
 
   h1 {
@@ -89,7 +89,7 @@
   }
 
   ul {
-    list-style-type: "🇺🇸 ⮞ ";
+    list-style-type: "🇺🇸  ";
     margin-left: 3em;
   }
 
@@ -116,4 +116,20 @@
 
 @utility break-word {
   word-break: break-word;
+}
+
+.strong-move {
+  @apply bg-primary p-2 px-4 rounded-lg my-2 text-xl;
+}
+
+.sarcastic-highlight {
+  @apply font-schoolbell;
+}
+
+footer {
+  @apply bg-primary/50 p-4;
+}
+
+#title-section {
+  @apply w-full bg-primary text-white py-20 mb-20 text-center h-[95dvh] max-h-250;
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { type FC, useEffect, useState } from "react";
 
 const TEXT = "Spineless";
@@ -7,17 +8,21 @@ const DELAY = 14;
 
 const Title: FC = () => {
   const [index, setIndex] = useState(-4);
+  const pathname = usePathname();
   useEffect(() => {
+    if (pathname) setIndex(-4);
     const interval = setInterval(() => {
-      if (index >= DELAY + TEXT.length) {
-        clearInterval(interval);
-        return;
-      }
-      setIndex(index + 1);
+      setIndex((index) => {
+        if (index >= DELAY + TEXT.length) {
+          clearInterval(interval);
+          return index;
+        }
+        return index + 1;
+      });
     }, 150);
 
     return clearInterval.bind(this, interval);
-  });
+  }, [pathname]);
 
   return (
     <h1 className="flex flex-col items-center justify-center my-20 break-word">
