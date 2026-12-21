@@ -8,7 +8,7 @@ import { responseStoreServiceBinding } from "./cloudflare.config.ts";
 export default defineConfig({
   plugins: [
     vinext({
-      cache: responseStoreAdapter(),
+      cache: responseStoreAdapter({ mode: "self-contained" }),
       prerender: { routes: "*" },
       images: { optimizer: imagesOptimizer() },
     }),
