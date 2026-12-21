@@ -8,8 +8,7 @@
     "dev": "vite dev --port 3000",
     "build": "vite build",
     "start": "vite preview",
-    "deploy": "vinext-cloudflare deploy --warm-cache",
-    "deploy:response-store": "cf deploy --prebuilt --mode production --worker spineless-democrat-response-store"
+    "deploy": "vinext-cloudflare deploy --warm-cache"
   },
   "dependencies": {
     "@cloudflare/workers-response-store": "^1.2.1",
