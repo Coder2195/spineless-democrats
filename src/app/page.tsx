@@ -33,7 +33,7 @@ const HomePage: FC = () => {
             </p>
           </section>
 
-          <section className="flex gap-2 md:flex-row flex-col">
+          <section className="flex gap-4 md:flex-row flex-col">
             <div className="flex-1">
               <h3 className="strong-move">We cave under zero pressure!</h3>
               <p>
@@ -42,7 +42,7 @@ const HomePage: FC = () => {
                 voters!
               </p>
             </div>
-            <div className="py-4 overflow-x-auto w-full flex gap-4 md:w-1/3">
+            <div className="overflow-x-auto w-full flex gap-4 md:w-1/3">
               <Image
                 src="/criticisms/democrats-cave.avif"
                 width={500}

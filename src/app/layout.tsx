@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 const hexFranklin = localFont({
-  src: "../../public/fonts/hex-franklin.woff2",
+  src: "/fonts/hex-franklin.woff2",
   variable: "--font-hex-franklin",
 });
 
